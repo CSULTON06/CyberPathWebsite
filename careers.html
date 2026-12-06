@@ -45,6 +45,18 @@
         </article>
       </div>
     </section>
+      <section class="skills-section">
+      <h2>CyberPath Motivation</h2>
+      <p>Click the button for some encouragement!</p>
+
+      <p id="quote" aria-live="polite">
+        Your next step could lead to a great opportunity.
+      </p>
+
+      <button class="button" id="quote-button" type="button">
+        Generate Quote
+      </button>
+    </section>
   </main>
 
   <footer>
@@ -52,5 +64,22 @@
     <p>Your path to a cybersecurity career.</p>
     <p>&copy; 2026 CyberPath</p>
   </footer>
+  <script>
+    const quotes = [
+      "Every expert was once a beginner.",
+      "Small steps today build your future.",
+      "Keep learning. Your skills are your strength.",
+      "Challenges are opportunities to grow.",
+      "Your next step could lead to a great opportunity."
+    ];
+
+    const quoteText = document.getElementById("quote");
+    const quoteButton = document.getElementById("quote-button");
+
+    quoteButton.addEventListener("click", function () {
+      const randomIndex = Math.floor(Math.random() * quotes.length);
+      quoteText.textContent = quotes[randomIndex];
+    });
+  </script>
 </body>
 </html>
